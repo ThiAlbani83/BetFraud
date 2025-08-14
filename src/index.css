@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* Custom scrollbar for sidebar */
+.scrollbar-thin {
+  scrollbar-width: thin;
+}
+
+.scrollbar-thumb-green-600 {
+  scrollbar-color: #16a34a transparent;
+}
+
+.scrollbar-track-gray-800 {
+  scrollbar-color: #16a34a #1f2937;
+}
+
+/* Webkit scrollbar styles */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: #1f2937;
+  border-radius: 3px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #16a34a;
+  border-radius: 3px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #15803d;
+}
+
+/* Smooth transitions for all elements */
+* {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Custom gradient shadows */
+.gradient-shadow {
+  box-shadow: 0 4px 6px -1px rgba(34, 197, 94, 0.1),
+    0 2px 4px -1px rgba(34, 197, 94, 0.06);
+}
